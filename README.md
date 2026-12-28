@@ -6,7 +6,7 @@ A free 3D endless runner that plays in your browser. You are an ostrich on the r
 
 No download and no sign-up needed.
 
-[![The start screen: the police bear chasing the ostrich](screenshot.jpg)](https://samalkahansana.github.io/Freedome-Runners/)
+[![The start screen: the police bear chasing the ostrich](fr_ss.jpg)](https://samalkahansana.github.io/Freedome-Runners/)
 
 ## How to play
 
@@ -17,7 +17,7 @@ No download and no sign-up needed.
 | Dive | Swipe down | ↓ or S |
 | Pause | Pause button | P |
 
-The game gets faster the longer you run.
+The game and its music get faster the longer you run. You can change the sound and music volume in Settings.
 
 ## The maps
 
@@ -40,6 +40,7 @@ There is no game server and no score database. Best runs are signed with the pla
 
 - Sign in with a Nostr browser extension, or play as a guest with a key the game makes for you.
 - You can choose your own relays in the game.
+- **Your key is your music.** The tune in the game is made from your Nostr public key, so every player has their own. Tap the note next to a name in Top runners to hear theirs.
 - Scores are public, so anyone can see them.
 - Your guest key stays in your browser. Never share your secret key with anyone.
 
@@ -55,4 +56,6 @@ The whole game is one file. Download `index.html` and open it in a browser.
 
 - [three.js](https://threejs.org) for the 3D graphics (MIT License)
 - [nostr-tools](https://github.com/nbd-wtf/nostr-tools) for Nostr (public domain)
+- FluidR3 sound set by Frank Wen, for the instruments in the music (MIT License)
+- The roar is made from CC0 recordings from [OpenGameArt](https://opengameart.org)
 - The Lilita One and Nunito fonts (SIL Open Font License)
